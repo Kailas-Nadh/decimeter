@@ -1,5 +1,5 @@
 import { Tabs } from "expo-router";
-import { Navigation, AudioLines } from "lucide-react-native";
+import { Navigation, AudioLines, Wifi } from "lucide-react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 export const AppLayout = () => {
@@ -14,6 +14,14 @@ export const AppLayout = () => {
     >
       <Tabs.Screen
         name="index"
+        options={{
+          title: "Net Speed",
+          tabBarLabel: "Net Speed",
+          tabBarIcon: ({ color, size }) => <Wifi color={color} size={size} />,
+        }}
+      />
+      <Tabs.Screen
+        name="decibel"
         options={{
           title: "Decibel Meter",
           tabBarLabel: "Decibel Meter",
