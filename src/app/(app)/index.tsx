@@ -1,3 +1,3 @@
-import DecibelMonitor from "@/features/DecibelMonitor";
+import NetSpeed  from "@/features/NetSpeed";
 
-export default DecibelMonitor;
+export default NetSpeed;
