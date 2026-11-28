@@ -2,6 +2,7 @@ import { useTheme } from "@/shared/hooks/useTheme";
 import { useEffect, useRef, useState } from "react";
 import {
     Alert,
+    DimensionValue,
     PermissionsAndroid,
     Platform,
     Pressable,
@@ -93,7 +94,7 @@ export const DecibelMonitor = () => {
   };
   // Convert -160...0 dBFS to a convenient 0...120 display.
   const displayDb = Math.max(0, Math.min(120, Math.round(decibels + 120)));
-  const meterWidth = `${Math.min((displayDb / 120) * 100, 100)}%`;
+  const meterWidth: DimensionValue = `${Math.min((displayDb / 120) * 100, 100)}%`;
   return (
     <View style={[styles.container, { backgroundColor: theme["background"] }]}>
       <Text style={[styles.title, { color: theme["text"] }]}>
